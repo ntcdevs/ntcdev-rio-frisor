@@ -272,9 +272,10 @@
         "name": "Rio Frisør og Klinikk",
         "area": "Røyken",
         "type": "Frisør & Klinikk",
-        "address": "Røyken senter, Bråsetveien 3, 3440 Røyken",
+        "address": "Bråsetveien 3, 3440 Røyken",
         "phone": "+4792929256",
-        "bookingUrl": "https://bestill.timma.no/rioroykenas"
+        "bookingUrl": "https://bestill.timma.no/rioroykenas",
+        "place": "Røyken senter"
       },
       {
         "name": "Rio Frisør og Klinikk",
@@ -296,9 +297,10 @@
         "name": "Rio Klinikk",
         "area": "Lier",
         "type": "Klinikk",
-        "address": "Lierbyen senter, Bruveien 2, 3403 Lier",
+        "address": "Bruveien 2, 3403 Lier",
         "bookingUrl": "https://bestill.timma.no/rioklinikk",
-        "phone": "+4792960797"
+        "phone": "+4792960797",
+        "place": "Lierbyen senter"
       }
     ]
   }

@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 import { X, MapPin, ChevronRight, Phone, ArrowLeft, Clock } from "lucide-react";
 import config from "@/config.json";
 
-type Loc = { name: string; area: string; type: string; address: string; phone?: string; bookingUrl?: string };
+type Loc = { name: string; area: string; type: string; place?: string; address: string; phone?: string; bookingUrl?: string };
 
 /* Opens when any link with href="#bestill" is clicked (hero, navbar, offer, services).
    Picking a location goes to its bookingUrl; without one it shows "Kommer snart". */
@@ -82,7 +82,7 @@ export default function BookingModal() {
                   <span className="flex-1">
                     <span className="block font-[family-name:var(--font-playfair)] text-xl font-semibold" style={{ color: textColor }}>{l.area}</span>
                     <span className="block font-[family-name:var(--font-inter)] text-xs mt-0.5" style={{ color: `${textColor}66` }}>
-                      {l.type} · {l.address}
+                      {l.type} · {l.place ? `${l.place}, ` : ""}{l.address}
                     </span>
                   </span>
                   <ChevronRight size={18} style={{ color: accentColor }} />
@@ -97,7 +97,7 @@ export default function BookingModal() {
               Kommer snart
             </h2>
             <p className="font-[family-name:var(--font-inter)] text-sm mb-1" style={{ color: accentColor }}>
-              {soon.name} · {soon.area}
+              {soon.name} · {soon.area}{soon.place ? ` (${soon.place})` : ""}
             </p>
             <p className="font-[family-name:var(--font-inter)] text-sm leading-relaxed mb-8" style={{ color: `${textColor}80` }}>
               Online bestilling er ikke åpen ennå.{soon.phone ? " Ring oss så hjelper vi deg med å bestille time." : ""}

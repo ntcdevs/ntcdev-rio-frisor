@@ -3,7 +3,7 @@ import { Phone, MapPin } from "lucide-react";
 import SectionHeader from "@/components/shared/SectionHeader";
 import config from "@/config.json";
 
-type Loc = { name: string; area: string; type: string; address: string; phone?: string };
+type Loc = { name: string; area: string; type: string; place?: string; address: string; phone?: string };
 
 export default function Locations() {
   const { theme } = config;
@@ -25,8 +25,12 @@ export default function Locations() {
               <h3 className="font-[family-name:var(--font-playfair)] text-3xl font-semibold mb-1" style={{ color: textColor }}>
                 {l.area}
               </h3>
-              <p className="font-[family-name:var(--font-inter)] text-sm mb-6" style={{ color: `${textColor}66` }}>{l.name}</p>
-              <a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(l.address)}`}
+              <p className="font-[family-name:var(--font-inter)] text-sm mb-1" style={{ color: `${textColor}66` }}>{l.name}</p>
+              {l.place && (
+                <p className="font-[family-name:var(--font-inter)] text-sm font-semibold tracking-wide mb-6" style={{ color: accentColor }}>{l.place}</p>
+              )}
+              {!l.place && <div className="mb-5" />}
+              <a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent([l.place, l.address].filter(Boolean).join(", "))}`}
                 target="_blank" rel="noopener noreferrer"
                 className="flex items-start gap-3 mb-3 font-[family-name:var(--font-inter)] text-sm hover:opacity-80"
                 style={{ color: textColor }}>
