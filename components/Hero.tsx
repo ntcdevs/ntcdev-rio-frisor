@@ -236,11 +236,9 @@ function LogoHero() {
 
         <div className="order-1 lg:order-2 flex justify-center animate-fade-in">
           {logo && (
-            <div className="w-full max-w-[280px] sm:max-w-sm lg:max-w-md aspect-square overflow-hidden"
-              style={{ border: `1px solid ${accentColor}66`, boxShadow: `0 0 80px ${accentColor}33` }}>
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={logo} alt={business.name} className="w-full h-full object-cover" />
-            </div>
+            // eslint-disable-next-line @next/next/no-img-element
+            <img src={logo} alt={business.name} className="w-full max-w-[280px] sm:max-w-sm lg:max-w-md aspect-square object-contain"
+              style={{ filter: `drop-shadow(0 0 40px ${accentColor}33)` }} />
           )}
         </div>
       </div>
