@@ -1,9 +1,9 @@
 "use client";
-import { Phone, MapPin } from "lucide-react";
+import { Phone, MapPin, Clock } from "lucide-react";
 import SectionHeader from "@/components/shared/SectionHeader";
 import config from "@/config.json";
 
-type Loc = { name: string; area: string; type: string; place?: string; address: string; phone?: string };
+type Loc = { name: string; area: string; type: string; place?: string; address: string; phone?: string; hours?: { days: string; time: string }[] };
 
 export default function Locations() {
   const { theme } = config;
@@ -37,6 +37,19 @@ export default function Locations() {
                 <MapPin size={18} className="mt-0.5 flex-shrink-0" style={{ color: accentColor }} />
                 {l.address}
               </a>
+              {l.hours && (
+                <div className="flex items-start gap-3 mb-3 font-[family-name:var(--font-inter)] text-sm" style={{ color: textColor }}>
+                  <Clock size={18} className="mt-0.5 flex-shrink-0" style={{ color: accentColor }} />
+                  <div className="space-y-0.5">
+                    {l.hours.map((h) => (
+                      <p key={h.days}>
+                        <span style={{ color: `${textColor}99` }}>{h.days}</span>{" "}
+                        <span className="font-medium">{h.time}</span>
+                      </p>
+                    ))}
+                  </div>
+                </div>
+              )}
               {l.phone && (
                 <a href={`tel:${l.phone}`}
                   className="flex items-center gap-3 font-[family-name:var(--font-inter)] text-sm font-medium hover:opacity-80"

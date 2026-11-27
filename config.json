@@ -275,7 +275,13 @@
         "address": "Bråsetveien 3, 3440 Røyken",
         "phone": "+4792929256",
         "bookingUrl": "https://bestill.timma.no/rioroykenas",
-        "place": "Røyken senter"
+        "place": "Røyken senter",
+        "hours": [
+          {
+            "days": "Mandag–lørdag",
+            "time": "10:00–20:00"
+          }
+        ]
       },
       {
         "name": "Rio Frisør og Klinikk",
@@ -283,7 +289,13 @@
         "type": "Frisør & Klinikk",
         "address": "Slependveien 56A, 1341 Slependen",
         "phone": "+4794182687",
-        "bookingUrl": "https://bestill.timma.no/duofrisorslependen"
+        "bookingUrl": "https://bestill.timma.no/duofrisorslependen",
+        "hours": [
+          {
+            "days": "Mandag–lørdag",
+            "time": "10:00–22:00"
+          }
+        ]
       },
       {
         "name": "Rio Frisør og Barbershop",
@@ -291,7 +303,17 @@
         "type": "Frisør & Barbershop",
         "address": "Sandviksveien 163, 1337 Sandvika",
         "phone": "+4748515251",
-        "bookingUrl": "https://bestill.timma.no/riofrisor"
+        "bookingUrl": "https://bestill.timma.no/riofrisor",
+        "hours": [
+          {
+            "days": "Mandag–fredag",
+            "time": "10:00–19:00"
+          },
+          {
+            "days": "Lørdag",
+            "time": "10:00–18:00"
+          }
+        ]
       },
       {
         "name": "Rio Klinikk",
@@ -300,8 +322,19 @@
         "address": "Bruveien 2, 3403 Lier",
         "bookingUrl": "https://bestill.timma.no/rioklinikk",
         "phone": "+4792960797",
-        "place": "Lierbyen senter"
+        "place": "Lierbyen senter",
+        "hours": [
+          {
+            "days": "Mandag–fredag",
+            "time": "09:00–16:00"
+          }
+        ]
       }
     ]
+  },
+  "partner": {
+    "label": "Vi samarbeider med Dermaboost",
+    "name": "Dermaboost klinikk by Kaur",
+    "logo": "/rio/dermaboost.svg"
   }
 }

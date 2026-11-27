@@ -213,6 +213,11 @@ function LogoHero() {
             <span style={{ color: textColor }}>{hero.headline}</span>{" "}
             <span style={{ color: accentColor }}>{hero.headlineAccent}</span>
           </h1>
+          <div className="animate-fade-in-up animate-delay-200 flex flex-col items-center lg:items-start gap-3 mb-8">
+            <p className="font-[family-name:var(--font-inter)] text-sm tracking-[0.2em] uppercase text-white/70">{config.partner.label}</p>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={config.partner.logo} alt={config.partner.name} className="h-32 sm:h-40 w-auto" />
+          </div>
           <p className="animate-fade-in-up animate-delay-300 font-[family-name:var(--font-inter)] text-lg max-w-xl mx-auto lg:mx-0 leading-relaxed font-light mb-10 text-white/70">
             {hero.subheadline}
           </p>
